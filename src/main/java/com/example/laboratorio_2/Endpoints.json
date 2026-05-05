@@ -1,0 +1,21 @@
+{
+  "endpoints": "POST http://localhost:8080/api/pirates",
+  "name": "Monkey D. Luffy",
+  "bounty": 3000000000.0,
+  "crew": "Straw Hat",
+  "isAlive": true,
+
+  "endpoints": "GET http://localhost:8080/api/pirates",
+  "endpoints": "GET http://localhost:8080/api/pirates/{id}",
+  "endpoints": "PUT http://localhost:8080/api/pirates/{id}",
+
+  "name": "Monkey D. Luffy",
+  "bounty": 4000000000.0,
+  "crew": "Straw Hat",
+  "isAlive": true,
+
+  "endpoints": "DELETE http://localhost:8080/api/pirates/{id}"
+
+
+
+}
